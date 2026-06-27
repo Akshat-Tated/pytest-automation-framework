@@ -1,0 +1,25 @@
+# virtualenv
+.venv/
+
+# secrets — never commit
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# pytest + Allure generated output
+.pytest_cache/
+reports/allure-results/
+reports/logs/
+
+# screenshots (generated at runtime)
+screenshots/
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

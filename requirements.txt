@@ -1,0 +1,10 @@
+pytest
+selenium
+openpyxl
+pyyaml
+undetected-chromedriver
+webdriver-manager
+pytest-xdist
+allure-pytest
+pytest-order
+python-dotenv
